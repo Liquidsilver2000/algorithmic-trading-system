@@ -79,4 +79,8 @@ Buy and hold            -77.9373            -80.0050                   1.0
 
 ![Dashboard at desktop width](assets/screenshots/dashboard-desktop.png)
 
+
+![Analytical workflow](assets/screenshots/02_analytical_workflow.png)
+
+*Analytical workflow: representative analytical results from the application.*
 [Mobile dashboard](assets/screenshots/dashboard-mobile.png) · [Guided comparison](assets/screenshots/guided-comparison.png)
